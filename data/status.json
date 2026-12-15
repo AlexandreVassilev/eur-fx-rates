@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-14T23:32:24Z",
+ "last_updated": "2026-12-15T14:58:22Z",
  "history_start": "2025-01-01",
  "sources": {
   "Banque de France": {
@@ -10,8 +10,8 @@
     "SGD",
     "USD"
    ],
-   "checked_at": "2026-12-14T23:32:15Z",
-   "last_success": "2026-12-14T23:32:15Z",
+   "checked_at": "2026-12-15T14:58:16Z",
+   "last_success": "2026-12-15T14:58:16Z",
    "ok": true,
    "error": null
   },
@@ -19,8 +19,8 @@
    "currencies": [
     "AED"
    ],
-   "checked_at": "2026-12-14T23:32:17Z",
-   "last_success": "2026-12-14T23:32:17Z",
+   "checked_at": "2026-12-15T14:58:18Z",
+   "last_success": "2026-12-15T14:58:18Z",
    "ok": true,
    "error": null
   },
@@ -28,8 +28,8 @@
    "currencies": [
     "ARS"
    ],
-   "checked_at": "2026-12-14T23:32:23Z",
-   "last_success": "2026-12-14T23:32:23Z",
+   "checked_at": "2026-12-15T14:58:21Z",
+   "last_success": "2026-12-15T14:58:21Z",
    "ok": true,
    "error": null
   },
@@ -37,8 +37,8 @@
    "currencies": [
     "COP"
    ],
-   "checked_at": "2026-12-14T23:32:24Z",
-   "last_success": "2026-12-14T23:32:24Z",
+   "checked_at": "2026-12-15T14:58:22Z",
+   "last_success": "2026-12-15T14:58:22Z",
    "ok": true,
    "error": null
   }
