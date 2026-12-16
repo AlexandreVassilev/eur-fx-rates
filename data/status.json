@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-15T14:58:22Z",
+ "last_updated": "2026-12-16T01:36:48Z",
  "history_start": "2025-01-01",
  "sources": {
   "Banque de France": {
@@ -10,8 +10,8 @@
     "SGD",
     "USD"
    ],
-   "checked_at": "2026-12-15T14:58:16Z",
-   "last_success": "2026-12-15T14:58:16Z",
+   "checked_at": "2026-12-16T01:36:22Z",
+   "last_success": "2026-12-16T01:36:22Z",
    "ok": true,
    "error": null
   },
@@ -19,8 +19,8 @@
    "currencies": [
     "AED"
    ],
-   "checked_at": "2026-12-15T14:58:18Z",
-   "last_success": "2026-12-15T14:58:18Z",
+   "checked_at": "2026-12-16T01:36:24Z",
+   "last_success": "2026-12-16T01:36:24Z",
    "ok": true,
    "error": null
   },
@@ -28,30 +28,30 @@
    "currencies": [
     "ARS"
    ],
-   "checked_at": "2026-12-15T14:58:21Z",
+   "checked_at": "2026-12-16T01:36:31Z",
    "last_success": "2026-12-15T14:58:21Z",
-   "ok": true,
-   "error": null
+   "ok": false,
+   "error": "Could not download https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/EUR?fechadesde=2026-12-07&fechahasta=2026-12-16&limit=1000&offset=0 after 3 attempts: HTTP Error 400: Bad Request"
   },
   "Banco de la República (Colombia)": {
    "currencies": [
     "COP"
    ],
-   "checked_at": "2026-12-15T14:58:22Z",
-   "last_success": "2026-12-15T14:58:22Z",
+   "checked_at": "2026-12-16T01:36:48Z",
+   "last_success": "2026-12-16T01:36:48Z",
    "ok": true,
    "error": null
   }
  },
  "latest": {
-  "CHF": "2026-12-14",
-  "HKD": "2026-12-14",
-  "INR": "2026-12-14",
-  "SGD": "2026-12-14",
-  "USD": "2026-12-14",
-  "AED": "2026-12-14",
+  "CHF": "2026-12-15",
+  "HKD": "2026-12-15",
+  "INR": "2026-12-15",
+  "SGD": "2026-12-15",
+  "USD": "2026-12-15",
+  "AED": "2026-12-15",
   "ARS": "2026-12-14",
-  "COP": "2026-12-14"
+  "COP": "2026-12-15"
  },
  "conflicts": [],
  "flags": [
